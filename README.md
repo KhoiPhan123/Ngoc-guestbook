@@ -1,2 +1,1 @@
-Welcome to my guestbook
-print("Hello, World!")
+"No one can use you if you are useless"
